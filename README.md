@@ -80,6 +80,4 @@
 
 <div align="center">
 
-### 💡 "Aprender rápido e construir junto."
-
 </div>
